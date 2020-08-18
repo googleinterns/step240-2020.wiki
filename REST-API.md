@@ -1,0 +1,1 @@
+This page describes the functionality and interactions of the REST API.
