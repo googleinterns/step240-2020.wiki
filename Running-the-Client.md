@@ -3,7 +3,7 @@
 2. [Node.js and npm](https://nodejs.org/en/) are installed on your machine.
 
 # Setup
-1. cd to src/main/webapp and run npm install. This will fetch and install the Javascript dependencies for the project.
+1. cd to src/main/webapp and run _"npm install"_. This will fetch and install the Javascript dependencies for the project.
 2. Install [Parcel Bundler](https://parceljs.org/getting_started.html) using the command "_npm install -g parcel-bundler_". We will use to run and build our application.
 
 # Run the Application
