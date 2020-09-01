@@ -1,1 +1,0 @@
-This page describes the functionality and interactions of the UI.
