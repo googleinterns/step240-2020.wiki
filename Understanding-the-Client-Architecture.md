@@ -1,0 +1,18 @@
+## Core Components
+A detail of the core React Components used on the client-side. Non-exhaustive.
+### BuildSnapshotContainer
+### BuildSnapshot
+The component used to display build information for an individual commit.
+For details of the exact information displayed, see the [documentation for our REST API](www.google.com).
+
+The BuildSnapshot can occupy two [states](https://reactjs.org/docs/hooks-state.html).
+#### Collapsed
+Only the Header portion is displayed.
+#### Open
+The Component is extended, and the Tray portion is exposed. The tray portion contains commit meta data, as well as information on individual buildbots that built the commit.
+### Header
+Barebones Navigation Element, providing external links to information about BuildBot and our project.
+
+## Data Retrieval
+
+The client will retrieve BuildBot data via a GET Request to the REST API. This request will be performed as the BuildSnapshotContainer is [mounted](https://reactjs.org/docs/hooks-effect.html).
