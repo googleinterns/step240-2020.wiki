@@ -1,1 +1,0 @@
-An explanation of the front-end architecture.
