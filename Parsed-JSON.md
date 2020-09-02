@@ -1,1 +1,0 @@
-This page describes the format of the JSONs outputted by a parser.
