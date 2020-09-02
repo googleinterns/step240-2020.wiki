@@ -1,1 +1,0 @@
-This page describes the layout we use for the Datastore entries.
