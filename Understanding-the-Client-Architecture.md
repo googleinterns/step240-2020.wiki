@@ -1,5 +1,7 @@
 ## Core Components
-A detail of the core React Components used on the client-side. Non-exhaustive.
+A detail of the core React Components used to build our client interface.
+_Note this list is non-exhaustive, and excludes auxiliary/fragmented components._
+
 ### BuildSnapshotContainer
 ### BuildSnapshot
 The component used to display build information for an individual commit.
