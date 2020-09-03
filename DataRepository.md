@@ -5,8 +5,8 @@ It's responsibilities are managing and providing access to a database in which t
 
 ### Data flow
 There are two types of consumable data that can come from the Fetcher components:
-* ParsedGitData: raw commit data, containing only metadata surrounding the revision (e.g. commit hash, timestamp, branch)
-* ParsedBuildbotData: buildbot specific information, regarding the compilation of that revision (e.g. compilation status, logs)
+* [ParsedGitData](https://github.com/googleinterns/step240-2020/blob/master/src/main/java/com/google/graphgeckos/dashboard/storage/ParsedGitData.java): raw commit data, containing only metadata surrounding the revision (e.g. commit hash, timestamp, branch)
+* [ParsedBuildbotData](https://github.com/googleinterns/step240-2020/blob/master/src/main/java/com/google/graphgeckos/dashboard/storage/ParsedBuildbotData.java): buildbot specific information, regarding the compilation of that revision (e.g. compilation status, logs)
 
 ParsedGitData is used as a scaffolding for the actual database entry, modeled after the BuildInfo class. It is mandatory to firstly acquire the Git data for a revision, after which to begin acquiring BuildBot information, since the BuildBot information alone is not enough to create a database entry.
 
