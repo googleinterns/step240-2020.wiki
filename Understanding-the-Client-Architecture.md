@@ -1,5 +1,6 @@
 ## Core Components
 A detail of the core React Components used to build our client interface.
+
 _Note this list is non-exhaustive, and excludes auxiliary/fragmented components._
 
 ### BuildSnapshotContainer
