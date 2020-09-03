@@ -2,4 +2,6 @@ The GitHub fetcher (```GitHubController.java```) is a classic Spring ```@RestCon
 
 This component requires additional setup from the GitHub API side -- GitHub Webhooks must be enabled for the app url. The url that should be provided for setting up the GitHub Webhooks should be ```base_url/github-info```.
 
+The fetcher gets data from the API and places it into the storage, using an instance of the ```StorageRepository```.
+
 See ```GitHubController.java``` to learn more.
