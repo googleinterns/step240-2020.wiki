@@ -11,3 +11,11 @@ The implementation of this class relies heavily upon the [Spring Cloud GCP Frame
 
 ### Cleanup
 GCP provides in-depth data retention policy options, as such, this component does not have the responsibility of regular cleanup of old entries. However, if this is desired, it could be achieved by querying all entries older than a given timestamp, and deleting them sequentially, or in bulk, using a [`Scheduled` annotated](https://www.baeldung.com/spring-scheduled-tasks) routine.
+
+
+***
+### Relevant Links:
+- [Google Cloud Datastore Java Reference](https://googleapis.dev/java/google-cloud-datastore/latest/index.html)
+- [Spring Cloud GCP API Reference](https://googleapis.dev/java/spring-cloud-gcp/1.2.2.RELEASE/index.html)
+- [Google Cloud Datastore Concepts](https://cloud.google.com/datastore/docs/concepts/)
+- [Spring Cloud GCP Overview](https://spring.io/projects/spring-cloud-gcp#overview)
