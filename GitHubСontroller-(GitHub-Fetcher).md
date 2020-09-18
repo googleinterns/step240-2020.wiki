@@ -5,3 +5,5 @@ This component requires additional setup from the GitHub API side -- GitHub Webh
 The fetcher gets data from the API and places it into the storage, using an instance of the ```StorageRepository```.
 
 See ```GitHubController.java``` to learn more.
+
+This part of the application was added in [this CL](https://github.com/googleinterns/step240-2020/pull/58)
