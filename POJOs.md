@@ -1,4 +1,4 @@
-## This is the list of all the POJOs used by the storage component
+## This is the list of all the POJOs used in the application
 
 ### BuildBotData
 Contains the compile information from a single builder, for a single revision. It is produced by
