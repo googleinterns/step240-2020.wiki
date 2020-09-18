@@ -4,4 +4,4 @@ The Rest API is needed to integrate frontend part of the application with the ba
 
 Valid request to the endpoint should be of the following form: ```/builders/number={number}/offset={offset}```, where the number is a non-negative integer that represents the number of database entries to retrieve and the offset is also a non-negative integer that represents the offset from the latest database entry, for which to consider the requested number of entries.
 
-For example, to fetch two entries, starting from the second entry, the following url should be used: ```/builders/number=2/offset=1```
+For instance, to fetch two entries, starting from the second entry, the following url should be used: ```/builders/number=2/offset=1```
