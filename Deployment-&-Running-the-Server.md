@@ -6,6 +6,10 @@
 ## Setup
 Authenticate your account using <code>gcloud auth login</code> (optional)
 
+## Run server locally
+* Create a clean build of the application using <code>mvn clean package</code>.
+* Run server with <code>java -jar target/dashboard-VERSIONNUMBER.jar</code>
+
 ## Deploy
 **Having an authenticated account is mandatory to deploy**.
 
