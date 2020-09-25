@@ -1,3 +1,5 @@
+__TODO:__ use [proto buffer](https://github.com/protocolbuffers/protobuf) instead of this class.
+
 Reads config file ```src/main/resources/static/buildbots.txt``` and creates a list of data that is needed for initializing and running instances of ```BuildBotClient```. 
 
 Each client requires a BuildBot name, an initial id from where to start fetching and a delay (request frequency) __in seconds__. 
